@@ -2,7 +2,9 @@
 
 Making a dexterous robotic hand **walk on its four fingertips** in MuJoCo.
 
-![walk](figures/walk_x_strip.png)
+[![MuJoCo simulation of a robotic hand walking forward on four fingertips](figures/walk_x.gif)](figures/walk_x.mp4)
+
+[Watch the original video (MP4)](figures/walk_x.mp4)
 
 This is the second iteration of the project. The hand is a 16-DOF tendon-free finger
 assembly exported from CAD as `model/full_hand_final/robot.urdf`. Instead of grasping,
@@ -73,7 +75,7 @@ calculation and fresh CPU reproduction are documented in
 | Trunk height | 204.6 mm (free stance 210 mm) |
 | Fingertip penetration | ~7 mm |
 
-Videos: `figures/walk_x.mp4` (final gait), `figures/walk.mp4` (earlier gait).
+More gait videos: [alternate walking demo](figures/walk_x_v2.mp4) and [earlier gait](figures/walk.mp4).
 
 ## Layout
 
