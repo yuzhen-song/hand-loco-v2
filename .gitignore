@@ -19,7 +19,9 @@ model/_check_all.xml
 # Local reproduction environment and newly generated records
 .bootstrap/
 .runtime/
-outputs/
+outputs/*
+# demo renders are published so the docs can link them
+!outputs/videos/
 
 # Machine-specific measurements and connection settings
 configs/*.local.json

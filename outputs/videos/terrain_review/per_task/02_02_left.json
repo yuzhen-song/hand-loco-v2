@@ -1,0 +1,16 @@
+{
+  "frames": 75,
+  "decoded_frames": 75,
+  "fps": 12.5,
+  "duration_s": 6.0,
+  "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "runs": [
+    {
+      "run": "outputs/experiments/terrain/suite_v1/02_left",
+      "frames": 75,
+      "metrics_sha256": "58ac187ea874c6de672dd7c82a744583b4dfd166c70c4fa77c4001f1a1647bef",
+      "states_sha256": "6b1313d26b3228b2f250b471954718b6509218f70e086802570553583cb1e603"
+    }
+  ],
+  "mode": "recorded free-dynamics replay, approximately 2x speed"
+}

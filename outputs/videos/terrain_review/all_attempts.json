@@ -1,0 +1,82 @@
+{
+  "frames": 939,
+  "decoded_frames": 939,
+  "fps": 12.5,
+  "duration_s": 75.12,
+  "renderer": "llvmpipe (LLVM 15.0.7, 256 bits)",
+  "runs": [
+    {
+      "run": "outputs/experiments/terrain/suite_v1/01_reverse",
+      "frames": 75,
+      "metrics_sha256": "dfe4e8acbd2e4b984804838bc562aa555c6b658ea0b77285eef5487fc403eeeb",
+      "states_sha256": "ebcc3c60c89c0ade6c92623392dae349bf33220816bec0e611f46b8aa8241f10"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/02_left",
+      "frames": 75,
+      "metrics_sha256": "58ac187ea874c6de672dd7c82a744583b4dfd166c70c4fa77c4001f1a1647bef",
+      "states_sha256": "6b1313d26b3228b2f250b471954718b6509218f70e086802570553583cb1e603"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/03_right",
+      "frames": 75,
+      "metrics_sha256": "b31fc4cb57cc39db38f5dcbf87388e692b0b9a2f83a156da62078dc028909112",
+      "states_sha256": "cb2e495d5e8076012a9afa43776a093c4416f7bf68c6cfb1ccaea509abe12803"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/04_slope_10deg",
+      "frames": 75,
+      "metrics_sha256": "4feddc58f6104eb37410c58713637ebc4bd2afc83f1aa35364eb879b352450b0",
+      "states_sha256": "c5a5aabc19f0fc5a83d1e0022fb24462d2b5a0f0eb818a8bf01996cfa15dae1e"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/04_slope_3deg",
+      "frames": 75,
+      "metrics_sha256": "bc673f463b43b4cd147956cf797ee96d79b623e0bfb957d8b565c858b880eacb",
+      "states_sha256": "2350139551659d03809daf7180d52a4d2c31ec903701d00ff27607e1588859f4"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/04_slope_5deg",
+      "frames": 75,
+      "metrics_sha256": "87d0e1281f66ed23ef2b01b5f0e76c816ce735b44d503521f6d23e3a382ab09f",
+      "states_sha256": "1a5a8dd6cd705f792821e3d7c30e8279f11eae5c784a936c1d020561f07eecb4"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/05_step_10mm",
+      "frames": 125,
+      "metrics_sha256": "af15c2cad30fa2cd88cdbe22c40324839cf549ead0523b42dc578c1a82142764",
+      "states_sha256": "26f7e1dd8be0d05257cbc90826da4352872e2063c5ee2d47d7c4e054afbc7d95"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/05_step_20mm",
+      "frames": 125,
+      "metrics_sha256": "0678aef02dc3f2eb52cdf5335f3d3745c8c942f55169c001230ce83cc7425fbd",
+      "states_sha256": "6b16b720edeff8598fd5738f342bdb58821f4ce48be21cee78550db7eec8965c"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/05_step_5mm",
+      "frames": 125,
+      "metrics_sha256": "def983f2d3b035a9941a67b41988d05a8218b9b476bbf06faa527cd3e9f8a69b",
+      "states_sha256": "431f8bc7c86d8b15aa13dffab030b924dde72f6ca781b7893854cf8da3e665fa"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/06_jump_030",
+      "frames": 38,
+      "metrics_sha256": "1a81cc0134220f0f4305a7e6dbf4d2a9a5cc0c012cdaaa3a66b83664a7d8d7c1",
+      "states_sha256": "8e0653a5bd50850a9b8fe633c1741b61d52368cb64fa3566feee82dfd04925c1"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/07_jump_050",
+      "frames": 38,
+      "metrics_sha256": "caec741d2fa83b3c5ac621d29295aa4749f63b629d80d7ff17623ef0d678a7a2",
+      "states_sha256": "7f53582a84fb6324070d43a2224d1f994724bb7f3c4a9a2fdab3abadcc2a6a65"
+    },
+    {
+      "run": "outputs/experiments/terrain/suite_v1/08_jump_095",
+      "frames": 38,
+      "metrics_sha256": "a937fdbc26a70f85c23ab41b440836de664ffdb8bfe4805486f5197ccfe9ea94",
+      "states_sha256": "360946d8bce1113f4e0808654eab3c9857c8d101d0ca2fc86f5a6f255e8cabb4"
+    }
+  ],
+  "mode": "recorded free-dynamics replay, approximately 2x speed"
+}
